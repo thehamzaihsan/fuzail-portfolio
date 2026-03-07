@@ -1,4 +1,5 @@
 import { InteractiveNebulaShader } from "@/components/ui/liquid-shader";
+import { GrainCanvas } from "@/components/ui/grain-canvas";
 import localFont from "next/font/local";
 
 const clashDisplay = localFont({
@@ -10,6 +11,7 @@ export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden">
       <InteractiveNebulaShader />
+      <GrainCanvas />
       <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center">
         <div className="flex flex-col items-center gap-4">
           <h1 
